@@ -1,0 +1,2 @@
+# Variable to default NVIDIA GPU
+export MESA_D3D12_DEFAULT_ADAPTER_NAME=NVIDIA

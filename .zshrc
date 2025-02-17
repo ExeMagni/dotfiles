@@ -39,7 +39,8 @@ source ~/.zsh/plugins/dirhistory/dirhistory.plugin.zsh
 # Alias
 alias ls='eza --icons --colour=always --color-scale-mode=gradient --group-directories-first'
 # alias matlab='/usr/local/MATLAB/R2023b/bin/matlab'
- alias conda-init='source ~/.zsh/conda/conda-init.sh'
+# alias conda-init='source ~/.zsh/conda/conda-init.sh'
+alias select-nvidia='source ~/.zsh/nvidia/default-to-nvidia.sh'
 
 #export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0 export LIBGL_ALWAYS_INDIRECT=1
 source /opt/ros/jazzy/setup.zsh

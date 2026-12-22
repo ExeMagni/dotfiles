@@ -21,4 +21,4 @@ ln -s ~/dotfiles/.zshrc ~/.zshrc
 ln -s ~/dotfiles/.zsh ~/.zsh
 ```
 
-Respaldar antes los archivos existentes. `nvim/init.vim` tiene una ruta absoluta que hay que adaptar.
+Respaldar antes los archivos existentes.
